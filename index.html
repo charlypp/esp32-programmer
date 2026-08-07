@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <title>Programador ESP32</title>
+
+  <script
+    type="module"
+    src="https://unpkg.com/esp-web-tools@10/dist/web/install-button.js?module">
+  </script>
+
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      background: #111;
+      color: #eee;
+      font-family: Arial, sans-serif;
+    }
+
+    .panel {
+      width: min(420px, calc(100% - 40px));
+      padding: 32px;
+      border-radius: 16px;
+      background: #1d1d1d;
+      text-align: center;
+    }
+
+    h1 {
+      margin-top: 0;
+    }
+
+    p {
+      line-height: 1.5;
+      color: #bbb;
+    }
+  </style>
+</head>
+
+<body>
+  <main class="panel">
+    <h1>Programar ESP32</h1>
+
+    <p>
+      Conecta el dispositivo por USB y pulsa el botón.
+      Utiliza Google Chrome o Microsoft Edge.
+    </p>
+
+    <esp-web-install-button manifest="manifest.json">
+      <button slot="activate">
+        Conectar e instalar
+      </button>
+
+      <span slot="unsupported">
+        Este navegador no soporta WebSerial.
+        Utiliza Chrome o Edge.
+      </span>
+    </esp-web-install-button>
+  </main>
+</body>
+</html>
