@@ -1,0 +1,16 @@
+{
+  "name": "Mi dispositivo ESP32",
+  "version": "1.0.0",
+  "new_install_prompt_erase": true,
+  "builds": [
+    {
+      "chipFamily": "ESP32",
+      "parts": [
+        {
+          "path": "firmware-completo.bin",
+          "offset": 0
+        }
+      ]
+    }
+  ]
+}
